@@ -68,7 +68,7 @@
 
     // sounds / music
     let music = new Audio('Sounds/music.mp3');
-    let shootSound = new Audio('Sounds/shoot.wav');
+    let shootSound = new Audio('Sounds/game-blaster.wav');
     let killSound = new Audio('Sounds/laser.mp3');
     
 
